@@ -5,7 +5,7 @@
 **Project Link:** [View Project](http://learn.nextwork.org/projects/aws-security-secretsmanager)
 
 **Author:** Julius Jaramillo  
-**Email:** jhulz.727@gmail.com
+**Email:** juliusjaramillo08@gmail.com
 
 ---
 
