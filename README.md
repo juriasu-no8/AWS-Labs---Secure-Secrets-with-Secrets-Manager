@@ -9,6 +9,25 @@
 
 ---
 
+Executive Summary
+
+Login keys written directly into application code can be stolen by anyone who sees that code, putting data at risk and running up unexpected cloud costs. This training project demonstrated the problem using a small web app that lists AWS storage buckets, with its AWS keys saved in the code.
+
+GitHub blocked the upload of the insecure version. I moved the keys into AWS Secrets Manager, an encrypted vault, and updated the app to retrieve them only when it runs. I then removed the old keys from the project's Git history, because deleting them from the latest version alone would have left them visible in earlier ones.
+
+The final code uploaded without being blocked, and checks of the file and commit history found no remaining keys. For a live system, I would also replace any exposed key immediately, use temporary role-based access instead of long-lived keys, and scan code for secrets before every upload.
+
+Tools: AWS Secrets Manager, IAM, S3, Python (FastAPI, Boto3), Git, GitHub secret scanning
+
+Fix before you publish
+Deactivate the real AWS key. You put your real key in config.py, and the write-up doesn't say you replaced it. If it's still active, deactivate it in IAM, and check that no screenshot shows it.
+Correct the reason GitHub blocked the push. You say the likely cause was pushing to the original repository instead of your fork. The rest of your write-up points to secret scanning detecting the keys. Check your screenshot of the error, as an interviewer may ask about this.
+Remove "ChatGPT said:" from the Secrets Manager section, and rewrite that part in your own words.
+Fix the unfinished sentence that starts "As an extension for this project, I also decided to... to set up my virtual environment, I installed...".
+Consider removing your second email address (the Gmail one in the Git setup command).
+
+---
+
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-secretsmanager_r7s8t9u0)
 
 ---
