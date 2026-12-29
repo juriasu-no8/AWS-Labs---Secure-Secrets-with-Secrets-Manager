@@ -9,7 +9,7 @@
 
 ---
 
-Executive Summary
+# Executive Summary
 
 Login keys written directly into application code can be stolen by anyone who sees that code, putting data at risk and running up unexpected cloud costs. This training project demonstrated the problem using a small web app that lists AWS storage buckets, with its AWS keys saved in the code.
 
@@ -169,7 +169,7 @@ I verified that my hardcoded credentials were out of sight in the repository by 
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-secretsmanager_t5u6v7w8)
 
 ---
-Conclusion
+# Conclusion
 
 This project showed me that removing a secret from code isn't the same as removing it from a project. Updating the file took one change, but the old keys stayed in the Git history until I rewrote it. Resolving the merge conflict that followed was the hardest part, and it showed me why preventing a leak is much easier than cleaning one up.
 
