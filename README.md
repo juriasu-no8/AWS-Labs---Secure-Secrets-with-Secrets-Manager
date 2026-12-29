@@ -169,5 +169,11 @@ I verified that my hardcoded credentials were out of sight in the repository by 
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-secretsmanager_t5u6v7w8)
 
 ---
+Conclusion
 
+This project showed me that removing a secret from code isn't the same as removing it from a project. Updating the file took one change, but the old keys stayed in the Git history until I rewrote it. Resolving the merge conflict that followed was the hardest part, and it showed me why preventing a leak is much easier than cleaning one up.
+
+I also learned that a secrets vault solves only part of the problem. It keeps keys out of the code, but the application still needs a secure way to prove its identity to the vault, and any key that may have been exposed should be replaced, not just hidden.
+
+My next step would be to run the app with an IAM role, which provides temporary credentials and removes the need for stored AWS keys. I would also add a secret scan before each commit, so that a mistake is caught on my own computer before it reaches GitHub.
 ---
