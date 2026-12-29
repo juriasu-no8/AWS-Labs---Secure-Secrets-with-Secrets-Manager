@@ -19,12 +19,6 @@ The final code uploaded without being blocked, and checks of the file and commit
 
 Tools: AWS Secrets Manager, IAM, S3, Python (FastAPI, Boto3), Git, GitHub secret scanning
 
-Fix before you publish
-Deactivate the real AWS key. You put your real key in config.py, and the write-up doesn't say you replaced it. If it's still active, deactivate it in IAM, and check that no screenshot shows it.
-Correct the reason GitHub blocked the push. You say the likely cause was pushing to the original repository instead of your fork. The rest of your write-up points to secret scanning detecting the keys. Check your screenshot of the error, as an interviewer may ask about this.
-Remove "ChatGPT said:" from the Secrets Manager section, and rewrite that part in your own words.
-Fix the unfinished sentence that starts "As an extension for this project, I also decided to... to set up my virtual environment, I installed...".
-Consider removing your second email address (the Gmail one in the Git setup command).
 
 ---
 
